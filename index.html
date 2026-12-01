@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Auto Fix Garage · Car servicing & repairs in Wilton, Cork</title>
+<meta name="description" content="Auto Fix Garage, Unit 17 University Hall Industrial Estate, Sarsfield Road, Wilton, Cork. Servicing, repairs, diagnostics and same-day help when you break down. Call 021 434 5451.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0B0C0E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="media/hero.jpg">
+<style>
+:root{
+  --ink:#0B0C0E; --steel:#141619; --steel2:#1C1F23; --line:rgba(237,235,230,.12);
+  --bone:#EDEBE6; --mute:rgba(237,235,230,.62);
+  --hot:#FF6B1A; --hot2:#FF9A4D;
+  --head:'Space Grotesk',system-ui,sans-serif; --body:'Inter',system-ui,sans-serif; --mono:'JetBrains Mono',ui-monospace,monospace;
+  --pad:clamp(20px,5vw,72px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--ink);color:var(--bone);font:400 16px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+h1,h2,h3{font-family:var(--head);font-weight:600;letter-spacing:-.025em;line-height:1.02}
+.hot{color:var(--hot)}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--hot);display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:22px;height:1px;background:currentColor}
+.grain{position:fixed;inset:0;pointer-events:none;z-index:90;opacity:.07;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font:600 15px/1 var(--body);transition:transform .25s,background .25s,color .25s}
+.btn-hot{background:var(--hot);color:#140800;box-shadow:0 10px 40px -10px rgba(255,107,26,.7)}
+.btn-hot:hover{transform:translateY(-2px);background:var(--hot2)}
+.btn-ghost{border:1px solid rgba(237,235,230,.28);color:var(--bone);backdrop-filter:blur(8px)}
+.btn-ghost:hover{border-color:var(--bone)}
+.btn .dot{width:8px;height:8px;border-radius:50%;background:currentColor}
+
+/* header */
+header{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:14px var(--pad);transition:background .35s,backdrop-filter .35s,border-color .35s;border-bottom:1px solid transparent}
+header.scrolled{background:rgba(11,12,14,.78);backdrop-filter:blur(14px);border-color:var(--line)}
+.brand{display:flex;flex-direction:column;line-height:1}
+.brand b{font:600 21px/1 var(--head);letter-spacing:-.02em}
+.brand b span{color:var(--hot)}
+.brand small{font:500 10px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--mute);margin-top:5px}
+.head-r{display:flex;align-items:center;gap:12px}
+.status{display:none;align-items:center;gap:8px;font:500 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.status i{width:8px;height:8px;border-radius:50%;background:#666}
+.status.open i{background:#3DDC84;box-shadow:0 0 0 0 rgba(61,220,132,.6);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 8px rgba(61,220,132,0)}100%{box-shadow:0 0 0 0 rgba(61,220,132,0)}}
+.head-call{min-height:42px;padding:0 18px;font-size:14px}
+nav.links{display:none;gap:28px;font-size:14px;color:var(--mute)}
+nav.links a:hover{color:var(--bone)}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-start;padding:76px var(--pad) 28px;overflow:hidden;isolation:isolate}
+.hero-bg{position:absolute;inset:0;z-index:-2;background:url(media/hero.jpg) center 40%/cover;transform:scale(1.08);animation:heroIn 2.4s cubic-bezier(.2,.7,.2,1) forwards;filter:saturate(.7) contrast(1.05) brightness(.85) blur(2.5px)}
+@keyframes heroIn{to{transform:scale(1)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:
+  radial-gradient(60% 50% at 72% 38%,rgba(255,107,26,.20),transparent 70%),
+  linear-gradient(180deg,rgba(11,12,14,.55) 0%,rgba(11,12,14,.35) 35%,rgba(11,12,14,.92) 78%,var(--ink) 100%)}
+#wrench3d{position:relative;display:block;z-index:0;pointer-events:none;width:calc(100% + 2*var(--pad));margin:0 calc(var(--pad)*-1) -8px;height:31svh;opacity:0;transition:opacity .6s}
+.wrench-ready #wrench3d{opacity:1}
+.hero-copy{position:relative;z-index:1;max-width:760px}
+.hero h1{font-size:clamp(44px,12.5vw,112px);margin:18px 0 18px}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln>span{display:block;transform:translateY(105%);animation:rise 1s cubic-bezier(.2,.8,.2,1) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.12s}
+@keyframes rise{to{transform:none}}
+.hero p.lede{font-size:clamp(16px,4.2vw,19px);color:var(--mute);max-width:520px;opacity:0;animation:fade .9s .45s forwards}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;opacity:0;animation:fade .9s .6s forwards}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.facts{position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,1fr);margin-top:36px;border-top:1px solid var(--line);opacity:0;animation:fade .9s .8s forwards}
+.facts div{padding:16px 10px 0 0}
+.facts b{display:block;font:600 clamp(18px,5vw,26px)/1 var(--head)}
+.facts span{display:block;margin-top:6px;font:500 10.5px/1.35 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+
+/* sections */
+section{position:relative;padding:clamp(80px,12vw,150px) var(--pad)}
+.sec-head{max-width:900px;margin-bottom:clamp(36px,6vw,64px)}
+.sec-head h2{font-size:clamp(36px,8.5vw,76px);margin-top:16px}
+.sec-head p{color:var(--mute);margin-top:16px;max-width:560px;font-size:17px}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* symptom finder */
+.finder{background:var(--steel)}
+.finder-grid{display:grid;gap:22px}
+.chips{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;margin:0 calc(var(--pad)*-1);padding-left:var(--pad);padding-right:var(--pad);scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;scroll-snap-align:start;min-height:46px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--steel2);font:500 14px/1 var(--body);color:var(--mute);white-space:nowrap;transition:all .25s}
+.chip[aria-selected=true]{background:var(--bone);color:var(--ink);border-color:var(--bone)}
+.panel{position:relative;border-radius:22px;overflow:hidden;background:var(--steel2);border:1px solid var(--line)}
+.panel-img{position:relative;aspect-ratio:16/10;overflow:hidden}
+.panel-img img{width:100%;height:100%;object-fit:cover;transition:opacity .45s,transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.panel-img img.swap{opacity:0;transform:scale(1.06)}
+.panel-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(28,31,35,.95))}
+.panel-img .tag{position:absolute;left:18px;top:18px;z-index:1;background:rgba(11,12,14,.7);backdrop-filter:blur(8px);padding:8px 12px;border-radius:999px;font:500 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.panel-body{padding:4px 22px 26px;margin-top:-34px;position:relative;z-index:1}
+.panel-body h3{font-size:clamp(26px,6.5vw,38px)}
+.panel-cols{display:grid;gap:18px;margin-top:20px}
+.panel-cols h4{font:500 11px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--hot);margin-bottom:10px}
+.panel-cols ul{list-style:none}
+.panel-cols li{padding:9px 0;border-bottom:1px solid var(--line);font-size:15px;color:rgba(237,235,230,.86)}
+.panel-cols li:last-child{border:0}
+.panel .btn{margin-top:22px;width:100%}
+.panel-body.fade{animation:fade .5s both}
+
+/* services list */
+.svc{list-style:none;border-top:1px solid var(--line)}
+.svc li{position:relative;display:grid;grid-template-columns:38px 1fr 84px;gap:14px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+.svc .n{font:500 12px/1 var(--mono);color:var(--hot)}
+.svc h3{font-size:clamp(23px,6vw,44px);transition:transform .45s cubic-bezier(.2,.7,.2,1),color .3s}
+.svc p{color:var(--mute);font-size:14.5px;margin-top:6px;max-width:520px}
+.svc .thumb{width:84px;height:84px;border-radius:14px;overflow:hidden}
+.svc .thumb img{width:100%;height:100%;object-fit:cover}
+.cursor-img{display:none}
+
+/* process */
+.process{background:var(--steel)}
+.steps{position:relative;display:grid;gap:0;counter-reset:s}
+.steps::before{content:"";position:absolute;left:19px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.steps .bar{position:absolute;left:19px;top:8px;width:2px;height:0;background:var(--hot);box-shadow:0 0 18px var(--hot)}
+.step{position:relative;padding:0 0 44px 64px}
+.step:last-child{padding-bottom:0}
+.step .k{position:absolute;left:0;top:0;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--ink);border:1px solid var(--line);font:500 13px/1 var(--mono);transition:all .4s}
+.step.on .k{background:var(--hot);color:#140800;border-color:var(--hot)}
+.step h3{font-size:clamp(24px,6vw,34px);padding-top:4px}
+.step p{color:var(--mute);margin-top:8px;max-width:460px}
+
+/* breakdown band */
+.band{min-height:86svh;display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
+.band-bg{position:absolute;inset:-12% 0;z-index:-2;background:url(media/night.jpg) center/cover;will-change:transform}
+.band::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,var(--ink) 0%,rgba(11,12,14,.25) 30%,rgba(11,12,14,.55) 60%,rgba(11,12,14,.96) 100%)}
+.band h2{font-size:clamp(44px,11vw,120px)}
+.band p{color:rgba(237,235,230,.8);max-width:520px;margin:18px 0 26px;font-size:17px}
+
+/* rating */
+.rating{text-align:center}
+.score{font:600 clamp(120px,36vw,300px)/.85 var(--head);letter-spacing:-.06em;background:linear-gradient(180deg,var(--bone) 30%,rgba(237,235,230,.25));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stars{position:relative;display:inline-block;font-size:clamp(26px,7vw,40px);letter-spacing:6px;color:rgba(237,235,230,.18);margin-top:12px}
+.stars span{position:absolute;inset:0;width:0;overflow:hidden;color:var(--hot);white-space:nowrap;transition:width 1.6s cubic-bezier(.2,.7,.2,1)}
+.rating p{color:var(--mute);margin-top:14px;font-size:17px}
+.rating .btn{margin-top:28px}
+.promise{display:grid;gap:12px;margin-top:clamp(48px,8vw,90px);text-align:left}
+.promise div{padding:22px;border:1px solid var(--line);border-radius:18px;background:var(--steel)}
+.promise b{font:600 20px/1.2 var(--head)}
+.promise span{display:block;color:var(--mute);margin-top:8px;font-size:15px}
+
+/* visit */
+.visit{background:var(--steel)}
+.visit-grid{display:grid;gap:22px}
+.card{border:1px solid var(--line);border-radius:22px;background:var(--steel2);padding:24px}
+.addr{font:600 clamp(24px,6vw,34px)/1.15 var(--head)}
+.hours{list-style:none;margin-top:6px}
+.hours li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--mute)}
+.hours li:last-child{border:0}
+.hours li.today{color:var(--bone);font-weight:600}
+.hours li.today span:first-child::after{content:" · today";color:var(--hot);font:500 11px var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.perks{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.perks span{padding:9px 14px;border-radius:999px;background:var(--ink);border:1px solid var(--line);font-size:13px}
+.map{border-radius:22px;overflow:hidden;min-height:340px;border:1px solid var(--line);position:relative}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:invert(.92) hue-rotate(180deg) saturate(.4) contrast(.95)}
+.visit .btns{display:grid;gap:10px;margin-top:20px}
+
+footer{padding:56px var(--pad) 120px;border-top:1px solid var(--line)}
+.foot-word{font:600 clamp(56px,17vw,220px)/.9 var(--head);letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1px rgba(237,235,230,.22)}
+.foot-row{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;margin-top:28px;color:var(--mute);font-size:14px}
+
+/* mobile call bar */
+.callbar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px;border-radius:999px;background:rgba(20,22,25,.86);backdrop-filter:blur(16px);border:1px solid var(--line);transform:translateY(140%);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.callbar.show{transform:none}
+.callbar .btn{min-height:48px;font-size:14.5px;padding:0 12px}
+
+@media (min-width:640px){
+  .status{display:flex}
+  .promise{grid-template-columns:repeat(3,1fr)}
+  .panel-cols{grid-template-columns:1fr 1fr}
+}
+@media (min-width:980px){
+  nav.links{display:flex}
+  .hero{justify-content:center;padding-top:120px;padding-bottom:40px}
+  #wrench3d{position:absolute;left:40%;right:0;width:60%;top:0;height:100%;margin:0}
+  .hero-copy{max-width:640px}
+  .hero h1{font-size:clamp(64px,7.4vw,118px)}
+  .facts{max-width:640px;margin-top:56px}
+  .finder-grid{grid-template-columns:320px 1fr;gap:40px;align-items:start}
+  .chips{flex-direction:column;overflow:visible;margin:0;padding:0}
+  .chip{text-align:left;min-height:56px;border-radius:14px;font-size:15.5px;padding:0 20px}
+  .chip:hover{color:var(--bone);border-color:rgba(237,235,230,.35)}
+  .panel{display:grid;grid-template-columns:1.05fr 1fr}
+  .panel-img{aspect-ratio:auto;min-height:520px}
+  .panel-img::after{background:linear-gradient(90deg,transparent 60%,rgba(28,31,35,.9))}
+  .panel-body{margin:0;padding:40px 36px;display:flex;flex-direction:column;justify-content:center}
+  .panel-cols{grid-template-columns:1fr}
+  .panel .btn{width:auto;align-self:flex-start}
+  .svc li{grid-template-columns:70px 1fr;padding:30px 0;cursor:default}
+  .svc .thumb{display:none}
+  .svc li:hover h3{transform:translateX(14px);color:var(--hot)}
+  .cursor-img{display:block;position:fixed;left:0;top:0;z-index:40;width:340px;height:240px;border-radius:16px;overflow:hidden;pointer-events:none;opacity:0;transform:translate(-50%,-50%) scale(.85);transition:opacity .3s,transform .3s;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+  .cursor-img.on{opacity:1}
+  .cursor-img img{width:100%;height:100%;object-fit:cover}
+  .process .wrap{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
+  .process .sec-head{position:sticky;top:140px}
+  .visit-grid{grid-template-columns:1fr 1.2fr}
+  .visit .btns{grid-template-columns:1fr 1fr}
+  .callbar{display:none}
+  footer{padding-bottom:56px}
+}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition-duration:.01s!important}}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.165.0/examples/jsm/"}}</script>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header id="top">
+  <a class="brand" href="#" aria-label="Auto Fix Garage home"><b>Auto Fix<span>.</span></b><small>Garage · Wilton, Cork</small></a>
+  <nav class="links" aria-label="Main">
+    <a href="#finder">What's wrong?</a><a href="#services">Services</a><a href="#process">How it works</a><a href="#visit">Find us</a>
+  </nav>
+  <div class="head-r">
+    <span class="status" id="status"><i></i><em style="font-style:normal">Checking hours</em></span>
+    <a class="btn btn-hot head-call" href="tel:+353214345451">Call us</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" aria-label="Intro">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <canvas id="wrench3d" aria-hidden="true"></canvas>
+  <div class="hero-copy">
+    <div class="eyebrow">Sarsfield Road · Wilton · Cork</div>
+    <h1><span class="ln"><span>Fixed right.</span></span><span class="ln"><span>Explained <span class="hot">properly.</span></span></span></h1>
+    <p class="lede">Servicing, repairs and fault-finding for every kind of car. We tell you what's wrong and what it costs before we start, and we'll get you in the same day if you've broken down.</p>
+    <div class="hero-cta">
+      <a class="btn btn-hot" href="tel:+353214345451"><span class="dot"></span>021 434 5451</a>
+      <a class="btn btn-ghost" href="#finder">What's the car doing?</a>
+    </div>
+  </div>
+  <div class="facts">
+    <div><b>4.6 ★</b><span>97 Google reviews</span></div>
+    <div><b>9 – 6</b><span>Monday to Friday</span></div>
+    <div><b>Free</b><span>Parking on site</span></div>
+  </div>
+</section>
+
+<section class="finder" id="finder">
+  <div class="sec-head reveal">
+    <div class="eyebrow">Start here</div>
+    <h2>What's the car <span class="hot">doing?</span></h2>
+    <p>Pick the closest match. We'll show you what it usually points to, and what we do about it.</p>
+  </div>
+  <div class="finder-grid">
+    <div class="chips" role="tablist" aria-label="Symptoms" id="chips"></div>
+    <article class="panel reveal" aria-live="polite">
+      <div class="panel-img"><span class="tag" id="pTag"></span><img id="pImg" src="media/servicing.jpg" alt=""></div>
+      <div class="panel-body" id="pBody">
+        <h3 id="pTitle"></h3>
+        <div class="panel-cols">
+          <div><h4>Usually means</h4><ul id="pMeans"></ul></div>
+          <div><h4>What we do</h4><ul id="pDo"></ul></div>
+        </div>
+        <a class="btn btn-hot" href="tel:+353214345451"><span class="dot"></span>Ring and tell us</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="sec-head reveal">
+    <div class="eyebrow">In the workshop</div>
+    <h2>Everything the car <span class="hot">needs.</span></h2>
+    <p>One garage for the yearly service, the noise that won't go away, and the day it just won't start.</p>
+  </div>
+  <ul class="svc" id="svc">
+    <li class="reveal" data-img="media/servicing.jpg"><span class="n">01</span><div><h3>Full car servicing</h3><p>Oil, filters, plugs, fluids and a proper look over the whole car, done to schedule.</p></div><div class="thumb"><img loading="lazy" src="media/servicing.jpg" alt="Engine oil being poured during a service"></div></li>
+    <li class="reveal" data-img="media/repairs.jpg"><span class="n">02</span><div><h3>Engine repairs</h3><p>Misfires, leaks, rough running and loss of power, traced and fixed.</p></div><div class="thumb"><img loading="lazy" src="media/repairs.jpg" alt="Mechanic working on an engine"></div></li>
+    <li class="reveal" data-img="media/diagnostics.jpg"><span class="n">03</span><div><h3>Diagnostics</h3><p>Warning light on? We read the fault and find the cause, not just the code.</p></div><div class="thumb"><img loading="lazy" src="media/diagnostics.jpg" alt="Mechanic testing a car's electrics"></div></li>
+    <li class="reveal" data-img="media/brakes.jpg"><span class="n">04</span><div><h3>Brakes</h3><p>Pads, discs and callipers checked and replaced when they need it.</p></div><div class="thumb"><img loading="lazy" src="media/brakes.jpg" alt="Brake disc and calliper"></div></li>
+    <li class="reveal" data-img="media/underside.jpg"><span class="n">05</span><div><h3>Suspension & exhaust</h3><p>Knocks, rattles and blowing exhausts sorted with the car up on the lift.</p></div><div class="thumb"><img loading="lazy" src="media/underside.jpg" alt="Underside of a car on a lift"></div></li>
+    <li class="reveal" data-img="media/tyres.jpg"><span class="n">06</span><div><h3>Tyres</h3><p>New tyres fitted while you wait.</p></div><div class="thumb"><img loading="lazy" src="media/tyres.jpg" alt="Wheel being changed"></div></li>
+    <li class="reveal" data-img="media/battery.jpg"><span class="n">07</span><div><h3>Batteries & starting</h3><p>Flat batteries, starters and charging faults tested and replaced.</p></div><div class="thumb"><img loading="lazy" src="media/battery.jpg" alt="Car battery"></div></li>
+    <li class="reveal" data-img="media/night.jpg"><span class="n">08</span><div><h3>Breakdowns</h3><p>Broken down? Ring us. We take breakdowns in the same day.</p></div><div class="thumb"><img loading="lazy" src="media/night.jpg" alt="Car on a road at night"></div></li>
+  </ul>
+  <div class="cursor-img" id="cursorImg" aria-hidden="true"><img alt=""></div>
+</section>
+
+<section class="process" id="process">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">How a job goes</div>
+      <h2>No surprises <span class="hot">on the bill.</span></h2>
+      <p>You'll know what's wrong and what it costs before a spanner touches the car.</p>
+    </div>
+    <div class="steps" id="steps">
+      <div class="bar" id="stepBar"></div>
+      <div class="step"><span class="k">01</span><h3>Ring or drop in</h3><p>Tell us what the car is doing. Unit 17, University Hall Industrial Estate, Monday to Friday, 9 to 6.</p></div>
+      <div class="step"><span class="k">02</span><h3>We find the fault</h3><p>The car goes on the lift and gets looked at properly, so we fix the cause and not just the symptom.</p></div>
+      <div class="step"><span class="k">03</span><h3>We explain it and quote</h3><p>We talk you through what we found in plain English and give you a full quote. Nothing starts until you say so.</p></div>
+      <div class="step"><span class="k">04</span><h3>Back on the road</h3><p>We do the work, show you what was done, and you drive away.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-label="Breakdowns">
+  <div class="band-bg" id="bandBg" aria-hidden="true"></div>
+  <div class="reveal">
+    <div class="eyebrow">Broken down?</div>
+    <h2>Ring us <span class="hot">first.</span></h2>
+    <p>If the car has let you down, we'll take it in the same day and tell you straight what it needs.</p>
+    <a class="btn btn-hot" href="tel:+353214345451"><span class="dot"></span>Call 021 434 5451</a>
+  </div>
+</section>
+
+<section class="rating" id="reviews">
+  <div class="eyebrow reveal" style="justify-content:center">What drivers say</div>
+  <div class="score reveal" id="score">0.0</div>
+  <div class="stars reveal" aria-label="4.6 out of 5 stars">★★★★★<span id="starFill">★★★★★</span></div>
+  <p class="reveal">From 97 reviews on Google.</p>
+  <a class="btn btn-ghost reveal" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Auto+Fix+Garage+Sarsfield+Rd+Wilton+Cork">Read the reviews</a>
+  <div class="promise">
+    <div class="reveal"><b>Quote before we start</b><span>A full price up front, so you can decide.</span></div>
+    <div class="reveal"><b>Work explained</b><span>We show you what we found and what we did.</span></div>
+    <div class="reveal"><b>Same-day breakdowns</b><span>Stuck? We'll get the car in today.</span></div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="sec-head reveal">
+    <div class="eyebrow">Find us</div>
+    <h2>Just off <span class="hot">Sarsfield Road.</span></h2>
+  </div>
+  <div class="visit-grid">
+    <div class="card reveal">
+      <div class="mono" style="color:var(--mute)">Auto Fix Garage</div>
+      <p class="addr" style="margin-top:10px">Unit 17, University Hall Industrial Estate, Sarsfield Rd, Wilton, Cork</p>
+      <ul class="hours" id="hours" style="margin-top:18px">
+        <li data-d="1"><span>Monday</span><span>9:00 – 18:00</span></li>
+        <li data-d="2"><span>Tuesday</span><span>9:00 – 18:00</span></li>
+        <li data-d="3"><span>Wednesday</span><span>9:00 – 18:00</span></li>
+        <li data-d="4"><span>Thursday</span><span>9:00 – 18:00</span></li>
+        <li data-d="5"><span>Friday</span><span>9:00 – 18:00</span></li>
+        <li data-d="6"><span>Saturday</span><span>Closed</span></li>
+        <li data-d="0"><span>Sunday</span><span>Closed</span></li>
+      </ul>
+      <div class="perks"><span>Free parking</span><span>Wheelchair accessible</span><span>Waiting area</span></div>
+      <div class="btns">
+        <a class="btn btn-hot" href="tel:+353214345451"><span class="dot"></span>021 434 5451</a>
+        <a class="btn btn-ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=51.86901570,-8.50608640">Get directions</a>
+      </div>
+    </div>
+    <div class="map reveal">
+      <iframe title="Map to Auto Fix Garage" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=51.86901570,-8.50608640&z=16&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="foot-word" aria-hidden="true">Auto Fix.</div>
+  <div class="foot-row">
+    <span>Auto Fix Garage · Unit 17, University Hall Ind. Est., Sarsfield Rd, Wilton, Cork</span>
+    <a href="tel:+353214345451">021 434 5451</a>
+    <span>Mon – Fri 9:00 – 18:00</span>
+  </div>
+</footer>
+
+<div class="callbar" id="callbar">
+  <a class="btn btn-hot" href="tel:+353214345451"><span class="dot"></span>Call now</a>
+  <a class="btn btn-ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=51.86901570,-8.50608640">Directions</a>
+</div>
+
+<script>
+// ---- symptom finder
+const S=[
+ {k:'Due a service',img:'media/servicing.jpg',tag:'Servicing',t:'It\'s due a service',m:['Service light on, or a year / set mileage since the last one','Oil dark or low','Filters and plugs due a change'],d:['Oil and filter change','Plugs, fluids and belts checked','Full look over brakes, tyres and lights']},
+ {k:'Warning light on',img:'media/diagnostics.jpg',tag:'Diagnostics',t:'A warning light came on',m:['Engine management fault','Sensor, ignition or emissions problem','Sometimes something small, sometimes not'],d:['Read the fault codes','Test to find the real cause','Explain it and quote before fixing']},
+ {k:'Brakes grinding',img:'media/brakes.jpg',tag:'Brakes',t:'Brakes are grinding or squealing',m:['Pads worn down to the metal','Scored or warped discs','Sticking calliper'],d:['Wheels off and brakes inspected','Pads and discs replaced if needed','Road test before you collect']},
+ {k:'Knocks over bumps',img:'media/underside.jpg',tag:'Suspension',t:'Knocking over bumps',m:['Worn drop links or bushes','Tired shock absorbers','Loose exhaust brackets'],d:['Car up on the lift','Find the worn part','Replace it and re-check']},
+ {k:'Won\'t start',img:'media/battery.jpg',tag:'Batteries & starting',t:'It won\'t start',m:['Flat or failing battery','Starter motor fault','Alternator not charging'],d:['Test battery and charging','Find what\'s draining or failing','Replace and get you going']},
+ {k:'Losing power',img:'media/repairs.jpg',tag:'Engine',t:'It\'s losing power or running rough',m:['Worn spark plugs or coil pack','Air or fuel supply fault','Engine wear'],d:['Diagnose under the bonnet','Replace plugs, coils or parts','Show you what was wrong']},
+ {k:'Broken down',img:'media/night.jpg',tag:'Breakdowns',t:'I\'ve broken down',m:['Anything from a flat battery to a failed part','You need it looked at today'],d:['Ring 021 434 5451','We take it in the same day','Straight answer on what it needs']}
+];
+const chips=document.getElementById('chips'),pImg=document.getElementById('pImg'),pBody=document.getElementById('pBody');
+S.forEach(x=>{const im=new Image();im.src=x.img});
+function pick(i){
+  const x=S[i];
+  [...chips.children].forEach((c,j)=>c.setAttribute('aria-selected',j===i));
+  pImg.classList.add('swap');
+  setTimeout(()=>{pImg.src=x.img;pImg.alt=x.tag;pImg.classList.remove('swap')},220);
+  document.getElementById('pTag').textContent=x.tag;
+  document.getElementById('pTitle').textContent=x.t;
+  document.getElementById('pMeans').innerHTML=x.m.map(s=>'<li>'+s+'</li>').join('');
+  document.getElementById('pDo').innerHTML=x.d.map(s=>'<li>'+s+'</li>').join('');
+  pBody.classList.remove('fade');void pBody.offsetWidth;pBody.classList.add('fade');
+}
+S.forEach((x,i)=>{const b=document.createElement('button');b.className='chip';b.role='tab';b.textContent=x.k;b.onclick=()=>{pick(i);if(innerWidth<980)b.scrollIntoView({inline:'center',block:'nearest',behavior:'smooth'})};chips.appendChild(b)});
+pick(0);
+
+// ---- open / closed (Irish time)
+(function(){
+  const now=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Dublin'}));
+  const d=now.getDay(),h=now.getHours()+now.getMinutes()/60,open=d>=1&&d<=5&&h>=9&&h<18;
+  const el=document.getElementById('status');el.classList.toggle('open',open);
+  el.querySelector('em').textContent=open?'Open now · till 6pm':'Closed · opens '+(d>=1&&d<=4&&h>=18?'9am tomorrow':(d>=1&&d<=5&&h<9?'9am today':'Monday 9am'));
+  const li=document.querySelector('#hours li[data-d="'+d+'"]');if(li)li.classList.add('today');
+})();
+
+// ---- header, call bar
+const header=document.querySelector('header'),callbar=document.getElementById('callbar');
+function onScroll(){
+  const y=scrollY;header.classList.toggle('scrolled',y>40);callbar.classList.toggle('show',y>innerHeight*.6);
+  // band parallax
+  const bb=document.getElementById('bandBg'),r=bb.parentElement.getBoundingClientRect();
+  if(r.bottom>0&&r.top<innerHeight){bb.style.transform='translate3d(0,'+((r.top/innerHeight)*-10)+'%,0)'}
+  // process line
+  const st=document.getElementById('steps'),sr=st.getBoundingClientRect(),p=Math.min(Math.max((innerHeight*.6-sr.top)/sr.height,0),1);
+  document.getElementById('stepBar').style.height=(p*(sr.height-16))+'px';
+  st.querySelectorAll('.step').forEach(s=>{s.classList.toggle('on',s.getBoundingClientRect().top<innerHeight*.6)});
+}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+// ---- reveals + score counter
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target);
+  if(e.target.id==='score'){const t0=performance.now();(function tick(n){const k=Math.min((n-t0)/1400,1),v=4.6*(1-Math.pow(1-k,3));e.target.textContent=v.toFixed(1);if(k<1)requestAnimationFrame(tick)})(t0);document.getElementById('starFill').style.width='92%'}
+}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+// ---- cursor photo on services (desktop)
+const ci=document.getElementById('cursorImg'),cim=ci.querySelector('img');let cx=0,cy=0,tx=0,ty=0;
+document.querySelectorAll('#svc li').forEach(li=>{
+  li.addEventListener('mouseenter',()=>{cim.src=li.dataset.img;ci.classList.add('on')});
+  li.addEventListener('mouseleave',()=>ci.classList.remove('on'));
+});
+addEventListener('mousemove',e=>{tx=e.clientX+190;ty=e.clientY},{passive:true});
+(function loop(){cx+=(tx-cx)*.14;cy+=(ty-cy)*.14;ci.style.transform='translate('+(cx-170)+'px,'+(cy-120)+'px) scale('+(ci.classList.contains('on')?1:.85)+')';requestAnimationFrame(loop)})();
+</script>
+<script type="module" src="wrenches.js"></script>
+</body>
+</html>
